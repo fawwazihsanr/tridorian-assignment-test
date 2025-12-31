@@ -1,0 +1,22 @@
+# Google Agent Development Kit
+google-adk>=0.1.0
+
+# Async HTTP client for parallel API calls
+aiohttp>=3.9.0
+
+# Sync HTTP for independent tools
+requests>=2.31.0
+
+# Environment variables management
+python-dotenv>=1.0.0
+
+# Async runtime support
+asyncio>=3.4.3
+
+# Testing framework
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Mocking for tests
+pytest-mock>=3.11.0

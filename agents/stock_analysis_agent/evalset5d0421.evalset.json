@@ -1,0 +1,116 @@
+{
+  "eval_set_id": "evalset5d0421",
+  "name": "evalset5d0421",
+  "eval_cases": [
+    {
+      "eval_id": "case8bef4f",
+      "conversation": [
+        {
+          "invocation_id": "e-9a6c8d66-7ea6-434b-8c18-d617f85f92b7",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hi there, can you please tell me about the company that provides youtube? I'm interested in its stock price and who its main competitors are. Please tell me a bit about the top competitor too."
+              }
+            ],
+            "role": "user"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "stock_analysis_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-5955c392-3f96-4d06-a05b-ff3185f9d62a",
+                        "args": {
+                          "ticker": "GOOGL"
+                        },
+                        "name": "analyze_stock_competitors"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "stock_analysis_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-5955c392-3f96-4d06-a05b-ff3185f9d62a",
+                        "name": "analyze_stock_competitors",
+                        "response": {
+                          "stock": {
+                            "ticker": "GOOGL",
+                            "price": 313.56,
+                            "change": 0.05,
+                            "change_percent": 0.01594845,
+                            "volume": 17812843,
+                            "high": 314.005,
+                            "low": 310.65
+                          },
+                          "competitors": [
+                            {
+                              "ticker": {
+                                "symbol": "AVGO",
+                                "companyName": "Broadcom Inc.",
+                                "price": 349.39,
+                                "mktCap": 1646369580504
+                              },
+                              "company_name": null,
+                              "industry": null,
+                              "sector": null,
+                              "market_cap": null,
+                              "description": null
+                            },
+                            {
+                              "ticker": {
+                                "symbol": "CSCO",
+                                "companyName": "Cisco Systems, Inc.",
+                                "price": 77.79,
+                                "mktCap": 307355646056
+                              },
+                              "company_name": null,
+                              "industry": null,
+                              "sector": null,
+                              "market_cap": null,
+                              "description": null
+                            },
+                            {
+                              "ticker": {
+                                "symbol": "FLEX",
+                                "companyName": "Flex Ltd.",
+                                "price": 62.56,
+                                "mktCap": 23134082920
+                              },
+                              "company_name": null,
+                              "industry": null,
+                              "sector": null,
+                              "market_cap": null,
+                              "description": null
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1767088927.641415
+        }
+      ],
+      "session_input": {
+        "app_name": "stock_analysis_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1767088955.7483861
+    }
+  ],
+  "creation_timestamp": 1767088951.2038798
+}
